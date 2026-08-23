@@ -4,7 +4,7 @@ export const siteConfig = {
   shortTitle: "Mina Mamdouh",
   description:
     "Professional Excel templates, financial models, dashboards and analytical tools designed to help businesses make smarter financial decisions.",
-  url: "https://minamamdouh.com",
+  url: "https://mina-mamdouh-financial-modeling.vercel.app",
   email: "mmina.mamdouh14@gmail.com",
   linkedin: "https://www.linkedin.com/in/",
   keywords: [
