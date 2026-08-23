@@ -29,6 +29,15 @@ export const products: Product[] = [
       "Business owners tracking departmental spend",
       "FP&A teams reporting to management",
     ],
+    benefits: [
+      "Spot budget overruns before they become a problem",
+      "Replace scattered spreadsheets with one consistent structure",
+      "Walk into management meetings with a ready-made dashboard",
+    ],
+    requirements: [
+      "Microsoft Excel 2016 or later (or Microsoft 365)",
+      "Basic familiarity with entering figures into Excel",
+    ],
     faqs: [
       {
         question: "Do I need advanced Excel skills to use this?",
@@ -76,6 +85,15 @@ export const products: Product[] = [
       "Small business owners",
       "Product managers evaluating new launches",
     ],
+    benefits: [
+      "Know exactly how many units or how much revenue you need to break even",
+      "Test pricing and cost changes before committing to them",
+      "Present profitability clearly to partners or investors",
+    ],
+    requirements: [
+      "Microsoft Excel 2016 or later (or Microsoft 365)",
+      "Your fixed and variable cost figures",
+    ],
     faqs: [
       {
         question: "Can I model more than one product at once?",
@@ -119,6 +137,15 @@ export const products: Product[] = [
       "Business owners wanting a monthly snapshot",
       "Finance teams reporting to stakeholders",
       "Operations managers tracking margins",
+    ],
+    benefits: [
+      "See revenue, cost and margin trends at a glance",
+      "Cut the time spent building reports from scratch each month",
+      "Give stakeholders a consistent, professional report format",
+    ],
+    requirements: [
+      "Microsoft Excel 2016 or later (or Microsoft 365)",
+      "Monthly financial figures to input",
     ],
     faqs: [
       {

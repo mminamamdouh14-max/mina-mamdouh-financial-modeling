@@ -12,6 +12,8 @@ export interface Product {
   features: string[];
   whatsIncluded: string[];
   idealFor: string[];
+  benefits: string[];
+  requirements: string[];
   faqs: ProductFaq[];
   price: number;
   currency?: string;
