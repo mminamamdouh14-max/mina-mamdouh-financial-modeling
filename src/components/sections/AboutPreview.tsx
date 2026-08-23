@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ArrowRight, Check } from "lucide-react";
 import { Section } from "@/components/ui/Section";
 import { Button } from "@/components/ui/Button";
@@ -17,16 +18,15 @@ export function AboutPreview() {
     <Section className="bg-white">
       <div className="grid grid-cols-1 items-center gap-16 lg:grid-cols-[0.85fr_1.15fr]">
         <div className="relative mx-auto w-full max-w-sm">
-          <div className="aspect-[4/5] w-full rounded-sm border border-gray-200 bg-navy-50">
-            <div className="flex h-full w-full items-center justify-center">
-              <span className="flex h-24 w-24 items-center justify-center rounded-full bg-navy-900 text-2xl font-semibold text-white">
-                MM
-              </span>
-            </div>
+          <div className="relative aspect-[4/5] w-full overflow-hidden rounded-sm border border-gray-200 bg-navy-50">
+            <Image
+              src="/images/mina-mamdouh.jpg"
+              alt={siteConfig.name}
+              fill
+              sizes="(min-width: 1024px) 384px, 90vw"
+              className="object-cover object-top"
+            />
           </div>
-          <p className="mt-3 text-center text-xs text-gray-400">
-            Professional photo placeholder
-          </p>
         </div>
 
         <div>

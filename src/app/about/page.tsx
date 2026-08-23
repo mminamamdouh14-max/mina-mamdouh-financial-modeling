@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { ArrowRight, GraduationCap, Award, Briefcase } from "lucide-react";
 import { Section, SectionHeading } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
@@ -30,14 +31,16 @@ export default function AboutPage() {
         <Container className="py-20 sm:py-24">
           <div className="grid grid-cols-1 items-center gap-14 lg:grid-cols-[0.8fr_1.2fr]">
             <div className="mx-auto w-full max-w-xs">
-              <div className="flex aspect-square w-full items-center justify-center rounded-sm border border-white/10 bg-white/5">
-                <span className="flex h-24 w-24 items-center justify-center rounded-full bg-gold-500 text-2xl font-semibold text-navy-950">
-                  MM
-                </span>
+              <div className="relative aspect-square w-full overflow-hidden rounded-sm border border-white/10 bg-white/5">
+                <Image
+                  src="/images/mina-mamdouh.jpg"
+                  alt={siteConfig.name}
+                  fill
+                  sizes="(min-width: 1024px) 320px, 60vw"
+                  className="object-cover object-top"
+                  priority
+                />
               </div>
-              <p className="mt-3 text-center text-xs text-gray-500">
-                Professional photo placeholder
-              </p>
             </div>
 
             <div>
@@ -49,10 +52,11 @@ export default function AboutPage() {
                 Analysis
               </h1>
               <p className="mt-5 max-w-xl text-base leading-relaxed text-gray-300">
-                {siteConfig.name} works at the intersection of financial
-                analysis and Excel-based tooling — building models, budgets
-                and dashboards that hold up under real business use, not just
-                in a demo.
+                {siteConfig.name} is a Senior Financial Analyst &amp; Budget
+                Controller working at the intersection of financial analysis
+                and Excel-based tooling — building models, budgets and
+                dashboards that hold up under real business use, not just in
+                a demo.
               </p>
 
               <div className="mt-8 flex flex-wrap gap-2">
@@ -74,7 +78,6 @@ export default function AboutPage() {
         <SectionHeading
           eyebrow="Background"
           title="Experience, education & certifications"
-          description="This section is a placeholder — add your real career history, certifications and education below."
         />
 
         <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-3">
@@ -86,8 +89,7 @@ export default function AboutPage() {
               Career History
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-gray-500">
-              Placeholder — add roles, companies and years of financial
-              analysis / budgeting experience.
+              Senior Financial Analyst &amp; Budget Controller
             </p>
           </Card>
           <Card>
@@ -98,8 +100,9 @@ export default function AboutPage() {
               Certifications
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-gray-500">
-              Placeholder — add relevant certifications (e.g. CFA, FMVA,
-              CMA).
+              FMVA® — Financial Modeling &amp; Valuation Analyst
+              <br />
+              FPAP — FP&amp;A Professional
             </p>
           </Card>
           <Card>
@@ -110,7 +113,7 @@ export default function AboutPage() {
               Education
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-gray-500">
-              Placeholder — add degree, university and graduation year.
+              Faculty of Commerce, Cairo University
             </p>
           </Card>
         </div>

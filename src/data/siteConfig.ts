@@ -6,7 +6,7 @@ export const siteConfig = {
     "Professional Excel templates, financial models, dashboards and analytical tools designed to help businesses make smarter financial decisions.",
   url: "https://mina-mamdouh-financial-modeling.vercel.app",
   email: "mmina.mamdouh14@gmail.com",
-  linkedin: "https://www.linkedin.com/in/",
+  linkedin: "https://www.linkedin.com/in/mina-mamdouh-fmva-a2362326b",
   keywords: [
     "Financial Modeling",
     "Excel Financial Models",
