@@ -1,69 +1,101 @@
-import Image from "next/image";
+import { Section, SectionHeading } from "@/components/ui/Section";
+import { Button } from "@/components/ui/Button";
+import { Card } from "@/components/ui/Card";
+import { Badge } from "@/components/ui/Badge";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <>
+      <Section className="pt-16">
+        <SectionHeading
+          eyebrow="Design System — Phase 2 Preview"
+          title="Typography, buttons, cards & badges"
+          description="This is a temporary preview page to validate the design system before the real homepage is built in Phase 3."
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
+
+        <div className="mt-12 space-y-4">
+          <h1 className="text-5xl font-semibold tracking-tight text-navy-900">
+            Heading 1 — Financial Models Built for Better Business Decisions.
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+          <h2 className="text-3xl font-semibold tracking-tight text-navy-900">
+            Heading 2 — Corporate Budget vs Actual Model
+          </h2>
+          <h3 className="text-xl font-semibold text-navy-900">
+            Heading 3 — What You&apos;ll Get
+          </h3>
+          <p className="max-w-2xl text-base leading-relaxed text-gray-600">
+            Body text — Professional Excel templates, financial models,
+            dashboards and analytical tools designed to help businesses make
+            smarter financial decisions.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="mt-12 flex flex-wrap items-center gap-4">
+          <Button variant="primary">Primary</Button>
+          <Button variant="accent">Explore Financial Models</Button>
+          <Button variant="outline">Work With Me</Button>
+          <Button variant="ghost">Ghost</Button>
         </div>
-      </main>
-    </div>
+
+        <div className="mt-12 flex flex-wrap gap-3">
+          <Badge variant="navy">Budgeting</Badge>
+          <Badge variant="gold">Featured</Badge>
+          <Badge variant="gray">Excel</Badge>
+        </div>
+
+        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <Card hover>
+            <Badge variant="navy">Financial Modeling</Badge>
+            <h3 className="mt-4 text-lg font-semibold text-navy-900">
+              Corporate Budget vs Actual Model
+            </h3>
+            <p className="mt-2 text-sm leading-relaxed text-gray-600">
+              Budget vs Actual, Monthly & YTD Analysis, Forecast, Variance
+              Analysis and a Management Dashboard.
+            </p>
+            <div className="mt-6 flex items-center justify-between">
+              <span className="text-lg font-semibold text-navy-900">$39</span>
+              <Button size="sm" variant="outline">
+                View Details
+              </Button>
+            </div>
+          </Card>
+
+          <Card hover>
+            <Badge variant="gold">Profitability</Badge>
+            <h3 className="mt-4 text-lg font-semibold text-navy-900">
+              Break-Even & Profitability Model
+            </h3>
+            <p className="mt-2 text-sm leading-relaxed text-gray-600">
+              Fixed & Variable Costs, Contribution Margin, Break-Even Point,
+              Scenario Analysis.
+            </p>
+            <div className="mt-6 flex items-center justify-between">
+              <span className="text-lg font-semibold text-navy-900">$19</span>
+              <Button size="sm" variant="outline">
+                View Details
+              </Button>
+            </div>
+          </Card>
+
+          <Card hover>
+            <Badge variant="gray">Dashboard</Badge>
+            <h3 className="mt-4 text-lg font-semibold text-navy-900">
+              Financial Dashboard
+            </h3>
+            <p className="mt-2 text-sm leading-relaxed text-gray-600">
+              Revenue, Cost, Profit, Margin, KPIs, Trends & Management
+              Reporting.
+            </p>
+            <div className="mt-6 flex items-center justify-between">
+              <span className="text-lg font-semibold text-navy-900">$79</span>
+              <Button size="sm" variant="outline">
+                View Details
+              </Button>
+            </div>
+          </Card>
+        </div>
+      </Section>
+    </>
   );
 }

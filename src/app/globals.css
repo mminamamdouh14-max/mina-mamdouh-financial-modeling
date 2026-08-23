@@ -2,25 +2,89 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #0b1b33;
+
+  /* Navy — primary brand color (corporate, trustworthy) */
+  --color-navy-50: #eef2f8;
+  --color-navy-100: #dce4f0;
+  --color-navy-200: #b9c9e1;
+  --color-navy-300: #8fa8cc;
+  --color-navy-400: #5d7fad;
+  --color-navy-500: #3a5c8a;
+  --color-navy-600: #2a4670;
+  --color-navy-700: #1e3557;
+  --color-navy-800: #142642;
+  --color-navy-900: #0b1b33;
+  --color-navy-950: #071224;
+
+  /* Gold — restrained accent for CTAs and highlights */
+  --color-gold-50: #fbf6ea;
+  --color-gold-100: #f5e9c8;
+  --color-gold-200: #ebd394;
+  --color-gold-300: #dfbb63;
+  --color-gold-400: #cda348;
+  --color-gold-500: #b8933f;
+  --color-gold-600: #967735;
+  --color-gold-700: #755c2a;
+  --color-gold-800: #55421f;
+  --color-gold-900: #382b15;
+
+  /* Neutral gray — cool-toned to sit alongside navy */
+  --color-gray-50: #f7f8fa;
+  --color-gray-100: #f0f2f5;
+  --color-gray-200: #e2e6eb;
+  --color-gray-300: #cbd2db;
+  --color-gray-400: #9aa5b1;
+  --color-gray-500: #6b7684;
+  --color-gray-600: #4c5563;
+  --color-gray-700: #363e4a;
+  --color-gray-800: #232933;
+  --color-gray-900: #161a21;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-navy-50: var(--color-navy-50);
+  --color-navy-100: var(--color-navy-100);
+  --color-navy-200: var(--color-navy-200);
+  --color-navy-300: var(--color-navy-300);
+  --color-navy-400: var(--color-navy-400);
+  --color-navy-500: var(--color-navy-500);
+  --color-navy-600: var(--color-navy-600);
+  --color-navy-700: var(--color-navy-700);
+  --color-navy-800: var(--color-navy-800);
+  --color-navy-900: var(--color-navy-900);
+  --color-navy-950: var(--color-navy-950);
+
+  --color-gold-50: var(--color-gold-50);
+  --color-gold-100: var(--color-gold-100);
+  --color-gold-200: var(--color-gold-200);
+  --color-gold-300: var(--color-gold-300);
+  --color-gold-400: var(--color-gold-400);
+  --color-gold-500: var(--color-gold-500);
+  --color-gold-600: var(--color-gold-600);
+  --color-gold-700: var(--color-gold-700);
+  --color-gold-800: var(--color-gold-800);
+  --color-gold-900: var(--color-gold-900);
+
+  --color-gray-50: var(--color-gray-50);
+  --color-gray-100: var(--color-gray-100);
+  --color-gray-200: var(--color-gray-200);
+  --color-gray-300: var(--color-gray-300);
+  --color-gray-400: var(--color-gray-400);
+  --color-gray-500: var(--color-gray-500);
+  --color-gray-600: var(--color-gray-600);
+  --color-gray-700: var(--color-gray-700);
+  --color-gray-800: var(--color-gray-800);
+  --color-gray-900: var(--color-gray-900);
+
+  --font-sans: var(--font-inter), Arial, Helvetica, sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
 }
