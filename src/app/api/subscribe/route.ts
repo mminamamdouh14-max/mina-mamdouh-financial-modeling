@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { sendNotification } from "@/lib/notify";
 
 export async function POST(request: Request) {
   const body = await request.json().catch(() => null);
@@ -12,8 +13,10 @@ export async function POST(request: Request) {
     );
   }
 
-  // Swap this for a real email provider (Resend, ConvertKit, Mailchimp, etc.)
-  console.log("Newsletter subscription:", { name, email });
+  await sendNotification("New newsletter subscriber", [
+    `Name: ${name || "(not provided)"}`,
+    `Email: ${email}`,
+  ]);
 
   return NextResponse.json({ success: true });
 }
