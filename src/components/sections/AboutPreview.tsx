@@ -30,7 +30,7 @@ export function AboutPreview() {
         </div>
 
         <div>
-          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-gold-600">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-gold-700">
             About
           </p>
           <h2 className="text-3xl font-semibold tracking-tight text-navy-900 sm:text-4xl">

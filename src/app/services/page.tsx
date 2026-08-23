@@ -59,7 +59,7 @@ export default function ServicesPage() {
                     <h2 className="mt-5 text-2xl font-semibold tracking-tight text-navy-900">
                       {service.name}
                     </h2>
-                    <p className="mt-2 text-sm font-medium text-gold-600">
+                    <p className="mt-2 text-sm font-medium text-gold-700">
                       {service.tagline}
                     </p>
                     <p className="mt-4 max-w-md text-sm leading-relaxed text-gray-600">

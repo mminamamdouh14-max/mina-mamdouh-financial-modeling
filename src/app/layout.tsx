@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { siteConfig } from "@/data/siteConfig";
 import "./globals.css";
 
@@ -39,6 +40,24 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${inter.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col bg-white text-navy-900">
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "ProfessionalService",
+            name: siteConfig.name,
+            description: siteConfig.description,
+            url: siteConfig.url,
+            email: siteConfig.email,
+            sameAs: [siteConfig.linkedin],
+            areaServed: "Worldwide",
+            serviceType: [
+              "Financial Modeling",
+              "Financial Analysis",
+              "Budgeting & Forecasting",
+              "Financial Dashboards",
+            ],
+          }}
+        />
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />

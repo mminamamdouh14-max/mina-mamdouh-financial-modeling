@@ -22,7 +22,7 @@ export function ArticleCard({ article }: { article: ContentItem }) {
       </p>
       <Link
         href={`/resources/${article.slug}`}
-        className="mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-navy-900 hover:text-gold-600"
+        className="mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-navy-900 hover:text-gold-700"
       >
         Read More
         <ArrowRight className="h-3.5 w-3.5" />

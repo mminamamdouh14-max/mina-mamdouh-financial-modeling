@@ -9,6 +9,8 @@ import { ArticleCard } from "@/components/blog/ArticleCard";
 import { NewsletterCTA } from "@/components/sections/NewsletterCTA";
 import { articles, getArticleBySlug } from "@/data/articles";
 import { formatDate } from "@/lib/utils";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { siteConfig } from "@/data/siteConfig";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -42,6 +44,17 @@ export default async function ArticlePage({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Article",
+          headline: article.title,
+          description: article.excerpt,
+          datePublished: article.date,
+          author: { "@type": "Person", name: siteConfig.name },
+          url: `${siteConfig.url}/resources/${article.slug}`,
+        }}
+      />
       <section className="border-b border-gray-200 bg-gray-50">
         <Container className="py-16">
           <Link

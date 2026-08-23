@@ -11,6 +11,8 @@ import { FaqAccordion } from "@/components/products/FaqAccordion";
 import { ProductCard } from "@/components/products/ProductCard";
 import { products, getProductBySlug } from "@/data/products";
 import { formatPrice } from "@/lib/utils";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { siteConfig } from "@/data/siteConfig";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -46,6 +48,24 @@ export default async function ProductDetailPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Product",
+          name: product.name,
+          description: product.shortDescription,
+          category: product.category,
+          url: `${siteConfig.url}/products/${product.slug}`,
+          brand: { "@type": "Brand", name: siteConfig.name },
+          offers: {
+            "@type": "Offer",
+            price: product.price,
+            priceCurrency: product.currency ?? "USD",
+            availability: "https://schema.org/InStock",
+            url: `${siteConfig.url}/products/${product.slug}`,
+          },
+        }}
+      />
       <section className="border-b border-gray-200 bg-gray-50">
         <Container className="py-16 sm:py-20">
           <p className="text-xs text-gray-500">
