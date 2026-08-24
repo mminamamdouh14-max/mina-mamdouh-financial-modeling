@@ -13,6 +13,8 @@ import { products, getProductBySlug } from "@/data/products";
 import { formatPrice } from "@/lib/utils";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { siteConfig } from "@/data/siteConfig";
+import { WhatsappIcon } from "@/components/icons/WhatsappIcon";
+import { whatsappLink } from "@/lib/utils";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -92,6 +94,19 @@ export default async function ProductDetailPage({ params }: Props) {
                 <Button href={buyHref} variant="accent" size="lg" id="buy">
                   Buy Now
                   <ArrowRight className="h-4 w-4" />
+                </Button>
+                <Button
+                  href={whatsappLink(
+                    siteConfig.whatsapp,
+                    `Hi, I'd like to buy "${product.name}" (${product.category}).`
+                  )}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  variant="outline"
+                  size="lg"
+                >
+                  <WhatsappIcon className="h-4 w-4" />
+                  Chat on WhatsApp
                 </Button>
                 <Button href="#features" variant="ghost" size="lg">
                   See Features

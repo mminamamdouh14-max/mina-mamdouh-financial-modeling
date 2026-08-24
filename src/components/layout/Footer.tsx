@@ -3,6 +3,8 @@ import { Mail, TrendingUp } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { siteConfig } from "@/data/siteConfig";
 import { LinkedinIcon } from "@/components/icons/LinkedinIcon";
+import { WhatsappIcon } from "@/components/icons/WhatsappIcon";
+import { whatsappLink } from "@/lib/utils";
 
 const columns = [
   {
@@ -53,6 +55,15 @@ export function Footer() {
               {siteConfig.description}
             </p>
             <div className="mt-6 flex items-center gap-4">
+              <a
+                href={whatsappLink(siteConfig.whatsapp)}
+                target="_blank"
+                rel="noreferrer noopener"
+                aria-label="WhatsApp"
+                className="flex h-9 w-9 items-center justify-center rounded-sm border border-white/10 text-gray-300 transition-colors hover:border-gold-500 hover:text-gold-400"
+              >
+                <WhatsappIcon className="h-4 w-4" />
+              </a>
               <a
                 href={siteConfig.linkedin}
                 target="_blank"

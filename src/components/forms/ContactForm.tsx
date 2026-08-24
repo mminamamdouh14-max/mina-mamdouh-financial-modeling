@@ -9,6 +9,7 @@ export function ContactForm({ initialMessage }: { initialMessage?: string }) {
   );
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
+  const [phone, setPhone] = useState("");
   const [message, setMessage] = useState(initialMessage ?? "");
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
@@ -18,12 +19,13 @@ export function ContactForm({ initialMessage }: { initialMessage?: string }) {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, message }),
+        body: JSON.stringify({ name, email, phone, message }),
       });
       if (!res.ok) throw new Error("Request failed");
       setStatus("success");
       setName("");
       setEmail("");
+      setPhone("");
       setMessage("");
     } catch {
       setStatus("error");
@@ -62,6 +64,18 @@ export function ContactForm({ initialMessage }: { initialMessage?: string }) {
             required
             value={email}
             onChange={(e) => setEmail(e.target.value)}
+            className="w-full rounded-sm border border-gray-300 px-4 py-2.5 text-sm focus:border-navy-500 focus:outline-none"
+          />
+        </div>
+        <div>
+          <label className="mb-1.5 block text-sm font-medium text-navy-900">
+            Phone Number (optional)
+          </label>
+          <input
+            type="tel"
+            value={phone}
+            onChange={(e) => setPhone(e.target.value)}
+            placeholder="e.g. 01012345678"
             className="w-full rounded-sm border border-gray-300 px-4 py-2.5 text-sm focus:border-navy-500 focus:outline-none"
           />
         </div>

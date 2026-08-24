@@ -20,3 +20,8 @@ export function formatDate(date: string) {
     day: "numeric",
   }).format(new Date(date));
 }
+
+export function whatsappLink(phone: string, message?: string) {
+  const base = `https://wa.me/${phone}`;
+  return message ? `${base}?text=${encodeURIComponent(message)}` : base;
+}

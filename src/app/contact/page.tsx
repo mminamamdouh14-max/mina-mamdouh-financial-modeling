@@ -6,6 +6,8 @@ import { getProductBySlug } from "@/data/products";
 import { getServiceBySlug } from "@/data/services";
 import { siteConfig } from "@/data/siteConfig";
 import { LinkedinIcon } from "@/components/icons/LinkedinIcon";
+import { WhatsappIcon } from "@/components/icons/WhatsappIcon";
+import { whatsappLink } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -45,6 +47,15 @@ export default async function ContactPage({ searchParams }: Props) {
         <ContactForm initialMessage={initialMessage} />
 
         <div className="space-y-4">
+          <a
+            href={whatsappLink(siteConfig.whatsapp, initialMessage)}
+            target="_blank"
+            rel="noreferrer noopener"
+            className="flex items-center gap-3 rounded-sm border border-gray-200 p-4 text-sm text-gray-700 transition-colors hover:border-navy-300"
+          >
+            <WhatsappIcon className="h-4 w-4 text-navy-700" />
+            Chat on WhatsApp
+          </a>
           <a
             href={`mailto:${siteConfig.email}`}
             className="flex items-center gap-3 rounded-sm border border-gray-200 p-4 text-sm text-gray-700 transition-colors hover:border-navy-300"

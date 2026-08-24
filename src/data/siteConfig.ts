@@ -7,6 +7,7 @@ export const siteConfig = {
   url: "https://mina-mamdouh-financial-modeling.vercel.app",
   email: "mmina.mamdouh14@gmail.com",
   linkedin: "https://www.linkedin.com/in/mina-mamdouh-fmva-a2362326b",
+  whatsapp: "201284426631",
   keywords: [
     "Financial Modeling",
     "Excel Financial Models",
